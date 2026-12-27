@@ -8,6 +8,9 @@
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>  
 </head>
+<audio id="musicaFondo" loop preload="auto">
+    <source src="assets/Cancion.mp3" type="audio/mpeg">
+</audio>
 <body>
   <span class="adorno uno" aria-hidden="true">♡</span>
   <span class="adorno dos" aria-hidden="true">✦</span>
@@ -197,13 +200,204 @@
     </section>
   </main>
 
-  <!-- PANTALLA 11: espacio provisional para seguir construyendo la experiencia. -->
-  <main id="pantalla11" class="pantalla" hidden>
-    <section class="contenido">
-      <h1>La siguiente pantalla la diseñaremos juntos 😎</h1>
+<!-- DIAPOSITIVA 11: recopilación de recuerdos -->
+<main id="pantalla11" class="pantalla" hidden>
+  <section class="contenido">
+    <img
+      class="gif-gato"
+      src="assets/1.jpeg"
+      alt="Primera fotografía de la recopilación"
+    >
+    <h1>Que comience la recopilación de risas con Pinooo!!!</h1>
+    <div class="acciones">
       <button class="boton-volver" type="button" onclick="mostrarPantalla(10)">← Volver</button>
-    </section>
-  </main>
+      <button type="button" onclick="mostrarPantalla(12)">Siuuuuu</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 12: segundo recuerdo -->
+<main id="pantalla12" class="pantalla" hidden>
+  <section class="contenido">
+    <video class="gif-gato video-gato" controls playsinline preload="metadata">
+      <source src="assets/2.mp4" type="video/mp4">
+      Tu navegador no puede reproducir este vídeo.
+    </video>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(11)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(13)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 13: recuerdo antiguo -->
+<main id="pantalla13" class="pantalla" hidden>
+  <section class="contenido">
+    <video class="gif-gato video-gato" controls playsinline preload="metadata">
+      <source src="assets/31.mp4" type="video/mp4">
+      Tu navegador no puede reproducir este vídeo.
+    </video>
+    <h1>Esta es más antigua jeje</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(12)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(14)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 14: en la biblioteca -->
+<main id="pantalla14" class="pantalla" hidden>
+  <section class="contenido">
+    <video class="gif-gato video-gato" controls playsinline preload="metadata">
+      <source src="assets/51.mp4" type="video/mp4">
+      Tu navegador no puede reproducir este vídeo.
+    </video>
+    <h1>En la biblio jajsjsjaj</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(13)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(15)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 15: quinto recuerdo -->
+<main id="pantalla15" class="pantalla" hidden>
+  <section class="contenido">
+    <video class="gif-gato video-gato" controls playsinline preload="metadata">
+      <source src="assets/6.mp4" type="video/mp4">
+      Tu navegador no puede reproducir este vídeo.
+    </video>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(14)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(16)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 16: baja de ahí -->
+<main id="pantalla16" class="pantalla" hidden>
+  <section class="contenido">
+    <video class="gif-gato video-gato" controls playsinline preload="metadata">
+      <source src="assets/7.mp4" type="video/mp4">
+      Tu navegador no puede reproducir este vídeo.
+    </video>
+    <h1>BAJA DE AHÍ!</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(15)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(17)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 17: la Alcazaba y el Jesús del escaparate -->
+<main id="pantalla17" class="pantalla" hidden>
+  <section class="contenido">
+    <img
+      class="gif-gato"
+      src="assets/8.jpeg"
+      alt="Recuerdo de la Alcazaba"
+    >
+    <h1>Cuando exploramos La Alcazaba, o cuando vimos al Jesús del escaparate jajajsja</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(16)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(18)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 18: los trineos -->
+<main id="pantalla18" class="pantalla" hidden>
+  <section class="contenido">
+    <video class="gif-gato video-gato" controls playsinline preload="metadata">
+      <source src="assets/91.mp4" type="video/mp4">
+      Tu navegador no puede reproducir este vídeo.
+    </video>
+    <h1>LOS TRINEOOSS</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(17)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(19)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 19: final de la recopilación -->
+<main id="pantalla19" class="pantalla" hidden>
+  <section class="contenido">
+    <img
+      class="gif-gato"
+      src="assets/10.jpeg"
+      alt="Último recuerdo de esta recopilación"
+    >
+    <h1>Y muchos más, pero me los reservo de momento jeje...</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(18)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(20)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 20: el señor Caracola pide perdón -->
+<main id="pantalla20" class="pantalla" hidden>
+  <section class="contenido">
+    <img
+      class="gif-gato"
+      src="https://media1.tenor.com/m/ebL6HTEgBPkAAAAd/puppy-dog-eyes-sad.gif"
+      alt="Gato poniendo ojitos para pedir perdón"
+    >
+    <h1>Lo siento mucho, me perdonaz?</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(19)">No, volver</button>
+      <button type="button" onclick="mostrarPantalla(21)">Mmm... No sé</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 21: el señor Caracola insiste -->
+<main id="pantalla21" class="pantalla" hidden>
+  <section class="contenido">
+    <img
+      class="gif-gato"
+      src="https://media1.tenor.com/m/n8Ql8FxaWTMAAAAd/kitten-love.gif"
+      alt="Gatito suplicando que le perdonen"
+    >
+    <h1>Pofa pofa pofa pofa</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(20)">Que no, volver</button>
+      <button type="button" onclick="mostrarPantalla(22)">Bueenoo</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 22: el señor Caracola celebra el perdón -->
+<main id="pantalla22" class="pantalla" hidden>
+  <section class="contenido">
+    <img
+      class="gif-gato"
+      src="https://media1.tenor.com/m/FGwYr4T29ngAAAAd/sextou-bom-dia.gif"
+      alt="Gato celebrando"
+    >
+    <h1>BIEEEENNNN GRACIAAASS  ❤️❤️❤️</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(21)">← Volver</button>
+      <button type="button" onclick="mostrarPantalla(23)">Siguiente →</button>
+    </div>
+  </section>
+</main>
+
+<!-- DIAPOSITIVA 23: final de la historia -->
+<main id="pantalla23" class="pantalla" hidden>
+  <section class="contenido">
+    <img
+      class="gif-gato"
+      src="https://media1.tenor.com/m/6PoL2oau5zAAAAAd/cat-sleep-orange-cat.gif"
+      alt="Gato naranja volviendo a dormirse"
+    >
+    <h1>Me vuelvo a dormir, chaooo</h1>
+    <div class="acciones">
+      <button class="boton-volver" type="button" onclick="mostrarPantalla(22)">← Volver</button>
+    </div>
+  </section>
+</main>
 
   <!-- Ilustración decorativa creada para esta página; no sustituye al GIF de Tenor. -->
   <img
